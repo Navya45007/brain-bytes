@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Feedback</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h2>Event Feedback</h2>
+
+  <textarea id="feedbackText" placeholder="Write your feedback..." rows="5"></textarea><br><br>
+
+  <select id="rating">
+    <option value="">Rate the event</option>
+    <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+    <option value="4">⭐⭐⭐⭐ Good</option>
+    <option value="3">⭐⭐⭐ Average</option>
+    <option value="2">⭐⭐ Poor</option>
+    <option value="1">⭐ Very Poor</option>
+  </select><br><br>
+
+  <button onclick="submitFeedback()">Submit Feedback</button>
+
+  <script type="module" src="js/feedback.js"></script>
+
+</body>
+</html>

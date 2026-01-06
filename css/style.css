@@ -1,0 +1,131 @@
+/* ---------- GLOBAL ---------- */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background:#dfe2e6;
+  color: #333;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  background: #1f2937;
+  color: white;
+  padding: 15px 30px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ---------- HEADINGS ---------- */
+h2 {
+  margin-top: 0;
+  color: #111827;
+}
+
+/* ---------- INPUTS ---------- */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0 20px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* ---------- BUTTONS ---------- */
+button {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+/* ---------- CARDS ---------- */
+.card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  margin: 15px 0;
+  background: #fafafa;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+}
+
+/* ---------- LINKS ---------- */
+a {
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- ALERT ---------- */
+.alert {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+.attendance-link,
+.link-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 14px;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.attendance-link:hover,
+.link-btn:hover {
+  background-color: #218838;
+}
+textarea, select {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
